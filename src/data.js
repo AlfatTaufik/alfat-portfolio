@@ -67,7 +67,7 @@ export const about =
 
 export const stats = [
   { value: 3, suffix: '', label: 'Years of Experience' },
-  { value: 12, suffix: '', label: 'Completed Projects' },
+  { value: 13, suffix: '', label: 'Completed Projects' },
   { value: 3, suffix: '', label: 'Countries Taught' },
 ]
 
@@ -226,6 +226,38 @@ export const projects = [
     links: { live: 'https://budget-track-chi.vercel.app', code: 'https://github.com/AlfatTaufik/Budget-track' },
   },
   {
+    slug: 'ai-dev-tracker',
+    category: 'Web',
+    tag: 'Web App',
+    title: 'AI Dev Tracker — offline-first learning tracker',
+    summary: 'A six-month AI roadmap with habits, a focus timer and weekly reviews that stay in sync across devices, even after working offline.',
+    description:
+      'AI Dev Tracker is the tool I use to follow my own roadmap from Python to LLMs while studying. It combines a 35-task checklist, a habit grid, a pomodoro timer that writes to the study log, and a weekly review. It installs on a phone, works offline, and syncs through an account.',
+    cover: '/images/projects/ai-dev-tracker.webp',
+    gallery: ['/images/projects/ai-dev-tracker-1.webp', '/images/projects/ai-dev-tracker-2.webp', '/images/projects/ai-dev-tracker-3.webp'],
+    meta: { Year: '2026', Type: 'Personal project', Role: 'Product & direction, built with Claude Code' },
+    stack: ['JavaScript', 'Firebase', 'PWA', 'GSAP'],
+    links: { live: 'https://alfattaufik.github.io/ai-dev-tracker/', code: 'https://github.com/AlfatTaufik/ai-dev-tracker' },
+    sections: [
+      {
+        title: 'Problem',
+        body: 'A study tracker gets used on a phone and a laptop, sometimes without a connection. If both devices simply upload their latest copy, one overwrites the other and progress disappears.',
+      },
+      {
+        title: 'Solution',
+        body: 'Every device keeps its own copy and remembers the version it last synced. When it reconnects, a three-way merge compares that version with the local and cloud data, so a tick on one device and a deletion on another both survive. Saving runs in a Firestore transaction, so when two devices save at once the second one merges again.',
+      },
+      {
+        title: 'Challenge',
+        body: 'Privacy had to hold without a server of my own. Firestore rules let each user reach only their own document. The optional share link reads a separate copy that leaves out the weekly reflections, and turning it off deletes that copy.',
+      },
+      {
+        title: 'Result',
+        body: 'A live, installable app in plain JavaScript with no build step. It opens offline, and visitors who never open the account section do not download the Firebase SDK.',
+      },
+    ],
+  },
+  {
     slug: 'trash2cash',
     category: 'Web',
     tag: 'Web App',
@@ -246,7 +278,7 @@ export const projects = [
     title: 'UGM Nexus — campus AI assistant',
     summary: 'Talky, a Gemini-powered chatbot that answers questions about UGM and reads the PDFs and photos you upload.',
     description:
-      'UGM Nexus is a campus assistant called Talky, built as my final project at Universitas Gadjah Mada. It answers questions about tuition (UKT), admissions, faculties and campus locations from a curated campus dataset, reads uploaded PDFs such as guides and schedules, and analyses photos of buildings or exam questions with Gemini. Quick-action buttons cover the most common questions, and the app ships as a Docker container.',
+      'UGM Nexus is a campus assistant called Talky, built as my final project at Universitas Gadjah Mada. It answers questions about tuition (UKT), admissions, faculties and campus locations from a small campus dataset, reads uploaded PDFs such as guides and schedules, and analyses photos of buildings or exam questions with Gemini. Quick-action buttons cover the most common questions, and a Dockerfile is included.',
     cover: '/images/projects/cover-nexus.webp',
     meta: { Year: '2025', Type: 'Final project, UGM', Role: 'Design & development' },
     stack: ['Python', 'Chainlit', 'Gemini API', 'pypdf', 'Docker'],
