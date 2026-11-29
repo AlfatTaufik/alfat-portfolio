@@ -212,6 +212,33 @@ export const projects = [
     ],
   },
   {
+    slug: 'roblox-game-design',
+    category: 'Teaching',
+    tag: 'Teaching',
+    title: 'Roblox game design for kids',
+    summary: 'Live lessons where a student builds their own Roblox game, "1+ Scrap", with an AI assistant connected to Roblox Studio.',
+    description:
+      'In live online sessions I teach a student to design and build their own game in Roblox Studio. Together we are building "1+ Scrap": an obstacle map, a weapon system with a pistol, rifle, shotgun and sniper, and an on-screen ammo counter. We also use Claude Code connected to Roblox Studio, so the student learns to describe what they want, check what the AI changed in the workspace, and test it in play mode.',
+    cover: '/images/projects/roblox-cover.webp',
+    gallery: ['/images/projects/roblox-1.webp', '/images/projects/roblox-2.webp', '/images/projects/roblox-3.webp', '/images/projects/roblox-4.webp'],
+    meta: { Year: '2026', Industry: 'Education', Client: 'Private student', Duration: 'Ongoing' },
+    stack: ['Roblox Studio', 'Luau', 'Claude Code', 'Google Meet'],
+    sections: [
+      {
+        title: 'Approach',
+        body: 'Every lesson starts from the game the student wants to make. We sketch the idea, build the smallest playable piece, test it in play mode and only then add the next feature, so there is always something that works.',
+      },
+      {
+        title: 'What we built',
+        body: 'A map with platforms and an obstacle route, a spawn point, and a weapon system the player switches between with the number keys: pistol, rifle, shotgun and sniper, each with its own ammo shown on screen.',
+      },
+      {
+        title: 'AI as a teammate',
+        body: 'With Claude Code connected to Roblox Studio, the student asks questions about the workspace and requests changes in plain language. The lesson is in reading and checking what the AI did, so they understand the game instead of just receiving it.',
+      },
+    ],
+  },
+  {
     slug: 'nusa-track',
     featured: 1,
     category: 'Web',
@@ -354,7 +381,7 @@ export const projectCategories = ['All', 'Web', 'Design', 'Teaching', 'Game', 'A
 // "Teach with me" page. Draft: pricing and testimonials wait for Alfat's input.
 export const teach = {
   intro:
-    'Live online coding lessons in English for young learners around the world. Students build real games, apps and designs from the first session, not just exercises.',
+    'Live online coding lessons in English for young learners around the world. Students build real games (in Python, Godot and Roblox), apps and designs from the first session, not just exercises.',
   facts: [
     { value: '3', label: 'Countries: Japan, USA, UK' },
     { value: '60', label: 'Minutes per live session' },
@@ -373,6 +400,12 @@ export const teach = {
       title: 'Game Development with Godot',
       body: 'Make a 2D game in Godot and learn GDScript along the way: characters, levels, dialogue, health and game logic.',
       image: '/images/project-godot.webp',
+    },
+    {
+      slug: 'roblox-game-design',
+      title: 'Roblox Game Design',
+      body: 'Build a Roblox game in Roblox Studio: maps, obstacle courses and weapon systems, with an AI assistant as a teammate the student learns to check.',
+      image: '/images/projects/roblox-cover.webp',
     },
     {
       slug: 'ui-ux-kids-curriculum',
