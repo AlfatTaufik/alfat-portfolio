@@ -59,7 +59,7 @@ export default function CaseStudy() {
         transition={{ duration: 0.8, delay: 0.15, ease: [0.2, 0.8, 0.2, 1] }}
       >
         <motion.div className="case__cover-inner" style={{ scale: coverScale }}>
-          <ProjectCover project={project} eager />
+          <ProjectCover project={project} eager poster />
         </motion.div>
       </motion.div>
 

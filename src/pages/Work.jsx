@@ -49,7 +49,7 @@ export default function Work() {
             >
               <Link className="work-card" to={`/projects/${p.slug}`}>
                 <div className="work-card__media">
-                  <ProjectCover project={p} />
+                  <ProjectCover project={p} poster />
                 </div>
                 <div className="work-card__meta">
                   <span className="tag">{p.tag}</span>

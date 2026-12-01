@@ -83,6 +83,8 @@ export const projectsIntro =
   'These selected projects reflect my passion for blending strategy with creativity — solving real problems through thoughtful design and impactful storytelling.'
 
 // `cover` is optional: projects without one get a typographic cover until photos are added.
+// `poster` is the designed 16:10 cover (title + framed screenshot) used on the Work grid and case study;
+// the featured cards on Home overlay their own title, so they keep the plain `cover`.
 export const projects = [
   {
     slug: 'business-digital-presence',
@@ -95,6 +97,7 @@ export const projects = [
     description:
       "Designed and developed websites for two distinct businesses: Bears Cinta Kamu, which offers internships with companies in Japan, and Coding First, a coding school for kids. Each site matches its audience — a clear, trustworthy program page for future interns, and a bright, friendly site for parents and children.",
     cover: '/images/projects/cover-web.webp',
+    poster: '/images/covers/business-digital-presence.webp',
     gallery: ['/images/projects/web-1.webp', '/images/projects/web-2.webp', '/images/projects/web-3.webp', '/images/projects/web-4.webp', '/images/projects/web-5.webp'],
     meta: { Year: '2025', Industry: 'Business', Client: 'Coding First & Bears Cinta Kamu', Duration: '1 month' },
     stack: ['WordPress', 'Elementor', 'HTML & CSS', 'SEO'],
@@ -127,6 +130,7 @@ export const projects = [
     description:
       'As an international Python instructor I deliver personalised coding lessons to students across the globe, including the USA, the UK and Japan. Breaking complex concepts into engaging, age-appropriate modules, I help young learners master Python fundamentals, logical reasoning and creative problem-solving.',
     cover: '/images/project-python.webp',
+    poster: '/images/covers/python-for-kids.webp',
     gallery: ['/images/projects/python-1.webp', '/images/projects/python-2.webp'],
     meta: { Year: '2026', Industry: 'Education', Client: 'Calief Anshori (United Kingdom)', Duration: 'Weekly' },
     stack: ['Python', 'Curriculum design', 'Remote teaching'],
@@ -158,6 +162,7 @@ export const projects = [
     description:
       'A mentorship programme that introduces young learners to UI/UX design with Figma. I guided students from layouts and colour theory to interactive prototypes, so they can visualise their ideas and understand how the apps and websites they use every day are built.',
     cover: '/images/project-figma.webp',
+    poster: '/images/covers/ui-ux-kids-curriculum.webp',
     gallery: ['/images/projects/cover-figma.webp', '/images/projects/figma-1.webp', '/images/projects/figma-2.webp', '/images/projects/figma-3.webp', '/images/projects/figma-4.webp'],
     meta: { Year: '2025', Industry: 'Design', Client: 'Calief Anshori', Duration: 'Weekly' },
     stack: ['Figma', 'Auto Layout', 'Components', 'Prototyping'],
@@ -189,6 +194,7 @@ export const projects = [
     description:
       'A 2D pixel-art exploration game built with the Godot Engine, where players interact with a living environment. I built the core mechanics from scratch: fluid movement, a dynamic NPC dialogue system, and an atmosphere that rewards curiosity and environmental storytelling.',
     cover: '/images/project-godot.webp',
+    poster: '/images/covers/godot-game-dev.webp',
     gallery: ['/images/projects/cover-godot.webp', '/images/projects/godot-1.webp', '/images/projects/godot-2.webp', '/images/projects/godot-3.webp', '/images/projects/godot-4.webp', '/images/projects/godot-5.webp'],
     meta: { Year: '2026', Industry: 'Tech', Client: 'Somechika (Japan)', Duration: 'Weekly' },
     stack: ['Godot', 'GDScript', 'State machines', 'Pixel art'],
@@ -220,6 +226,7 @@ export const projects = [
     description:
       'In live online sessions I teach a student to design and build their own game in Roblox Studio. Together we are building "1+ Scrap": an obstacle map, a weapon system with a pistol, rifle, shotgun and sniper, and an on-screen ammo counter. We also use Claude Code connected to Roblox Studio, so the student learns to describe what they want, check what the AI changed in the workspace, and test it in play mode.',
     cover: '/images/projects/roblox-cover.webp',
+    poster: '/images/covers/roblox-game-design.webp',
     gallery: ['/images/projects/roblox-1.webp', '/images/projects/roblox-2.webp', '/images/projects/roblox-3.webp', '/images/projects/roblox-4.webp'],
     meta: { Year: '2026', Industry: 'Education', Client: 'Private student', Duration: 'Ongoing' },
     stack: ['Roblox Studio', 'Luau', 'Claude Code', 'Google Meet'],
@@ -248,6 +255,7 @@ export const projects = [
     description:
       'Nusa Track keeps every wallet, investment and budget envelope in one place — “satu dompet, semua tercatat”. Data syncs securely through Supabase Cloud with local storage, and a demo mode lets anyone try it without an account.',
     cover: '/images/projects/nusa-track.webp',
+    poster: '/images/covers/nusa-track.webp',
     meta: { Year: '2026', Type: 'Personal project', Role: 'Design & development' },
     stack: ['React', 'Vite', 'Supabase'],
     links: { live: 'https://budget-track-chi.vercel.app', code: 'https://github.com/AlfatTaufik/Budget-track' },
@@ -261,6 +269,7 @@ export const projects = [
     description:
       'AI Dev Tracker is the tool I use to follow my own roadmap from Python to LLMs while studying. It combines a 35-task checklist, a habit grid, a pomodoro timer that writes to the study log, and a weekly review. It installs on a phone, works offline, and syncs through an account.',
     cover: '/images/projects/ai-dev-tracker.webp',
+    poster: '/images/covers/ai-dev-tracker.webp',
     gallery: ['/images/projects/ai-dev-tracker-1.webp', '/images/projects/ai-dev-tracker-2.webp', '/images/projects/ai-dev-tracker-3.webp'],
     meta: { Year: '2026', Type: 'Personal project', Role: 'Product & direction, built with Claude Code' },
     stack: ['JavaScript', 'Firebase', 'PWA', 'GSAP'],
@@ -293,6 +302,7 @@ export const projects = [
     description:
       'Trash2Cash (EcoPilah) teaches household waste sorting through play. Drag real photographed trash into a hanging two-layer bin, built with Pointer Events and a dependency-free Web Audio sound engine. The site also has a searchable waste directory, a decomposition timeline and a household waste impact calculator.',
     cover: '/images/projects/trash2cash.webp',
+    poster: '/images/covers/trash2cash.webp',
     meta: { Year: '2026', Type: 'Prototype', Role: 'Design & development' },
     stack: ['Vite', 'JavaScript', 'Pointer Events', 'Web Audio API'],
     links: { live: 'https://prototype-t2-c.vercel.app', code: 'https://github.com/AlfatTaufik/trash2cash' },
@@ -307,6 +317,7 @@ export const projects = [
     description:
       'UGM Nexus is a campus assistant called Talky, built as my final project at Universitas Gadjah Mada. It answers questions about tuition (UKT), admissions, faculties and campus locations from a small campus dataset, reads uploaded PDFs such as guides and schedules, and analyses photos of buildings or exam questions with Gemini. Quick-action buttons cover the most common questions, and a Dockerfile is included.',
     cover: '/images/projects/cover-nexus.webp',
+    poster: '/images/covers/ugm-nexus-ai.webp',
     meta: { Year: '2025', Type: 'Final project, UGM', Role: 'Design & development' },
     stack: ['Python', 'Chainlit', 'Gemini API', 'pypdf', 'Docker'],
     links: { code: 'https://github.com/AlfatTaufik/ugm-nexus-ai' },
@@ -320,6 +331,7 @@ export const projects = [
     description:
       'VoteSmecone was built for the school\'s P5 project on democracy. Students log in with their student number (NIS), read each candidate\'s vision and mission, vote, and follow the results on a live vote chart, with a four-step guide and Q&A for first-time voters. I built it with four teammates as Jantur Dev.',
     cover: '/images/projects/cover-vote.webp',
+    poster: '/images/covers/vote-smecone.webp',
     meta: { Year: '2023', Type: 'School project, team of 5', Role: 'Frontend developer' },
     stack: ['React', 'Vite', 'Tailwind CSS', 'NextUI', 'Chart.js'],
     links: { code: 'https://github.com/AlfatTaufik/FE-VoteSmecone2023' },
@@ -333,6 +345,7 @@ export const projects = [
     description:
       'ReLife is a mobile app designed in Figma around two habits: living healthily and recycling. A friendly mascot guides onboarding, the home screen shows a daily health score with exercise and food ideas, a comprehensive health assessment builds your profile, and EcoBank turns recycling into a habit.',
     cover: '/images/projects/cover-relife.webp',
+    poster: '/images/covers/relife.webp',
     meta: { Year: '2025', Type: 'App design', Role: 'UI/UX designer' },
     stack: ['Figma', 'Prototyping', 'Mobile UI'],
     links: { design: 'https://www.figma.com/design/D9xmLQtgkNT8KNuPNqzmeD/ReLife---Recycle-and-Healthy-Life?node-id=0-3' },
@@ -345,7 +358,8 @@ export const projects = [
     summary: 'Business solutions in Python that automate workflows and integrate AI APIs.',
     description:
       'As a software developer intern at OpsGuide.ai, I engineered business solutions in Python focused on workflow automation and AI API integration, and proactively found where AI could be applied to real business case studies.',
-    cover: '/images/projects/cover-opsguide.webp',
+    cover: '/images/project-web.webp',
+    poster: '/images/covers/opsguide-ai.webp',
     meta: { Year: '2025', Type: 'Internship', Role: 'Software Developer' },
     stack: ['Python', 'AI APIs', 'Automation'],
   },
@@ -358,6 +372,7 @@ export const projects = [
     description:
       'As a part-time frontend developer at Bakaran Project I designed AntriSmecone in Figma: applicants log in, fill in a registration form and receive a queue ticket with their number and a QR code, with an FAQ for common questions. The design covers desktop, tablet and mobile. Across my Bakaran work I turned designs like this into clean, responsive React code.',
     cover: '/images/projects/cover-bakaran.webp',
+    poster: '/images/covers/bakaran-project.webp',
     meta: { Year: '2023 – now', Type: 'Part-time', Role: 'Frontend Developer' },
     stack: ['Figma', 'React JS', 'Responsive design'],
     links: { design: 'https://www.figma.com/design/e3wSmzuQhDeBVbtliAYff6/Bakaran-Antrian?node-id=0-1' },
@@ -372,6 +387,7 @@ export const projects = [
       'I founded JClothes, a print-on-demand distribution business that partners with local manufacturers to deliver custom merchandise. I manage vendor relationships, negotiate production contracts and handle bulk orders for organisations — without owning manufacturing assets — and built the storefront frontend myself.',
     meta: { Year: '2024', Type: 'Own business', Role: 'Owner' },
     cover: '/images/projects/cover-jclothes.webp',
+    poster: '/images/covers/jclothes.webp',
     stack: ['Vendor management', 'Frontend', 'CSS'],
     links: { code: 'https://github.com/AlfatTaufik/JClothes-2.1.0' },
   },
