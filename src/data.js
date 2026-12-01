@@ -345,7 +345,7 @@ export const projects = [
     summary: 'Business solutions in Python that automate workflows and integrate AI APIs.',
     description:
       'As a software developer intern at OpsGuide.ai, I engineered business solutions in Python focused on workflow automation and AI API integration, and proactively found where AI could be applied to real business case studies.',
-    cover: '/images/project-web.webp',
+    cover: '/images/projects/cover-opsguide.webp',
     meta: { Year: '2025', Type: 'Internship', Role: 'Software Developer' },
     stack: ['Python', 'AI APIs', 'Automation'],
   },
