@@ -94,8 +94,8 @@ export const projects = [
       'Two company websites for two very different audiences: an internship program in Japan and a coding school for kids.',
     description:
       "Designed and developed websites for two distinct businesses: Bears Cinta Kamu, which offers internships with companies in Japan, and Coding First, a coding school for kids. Each site matches its audience — a clear, trustworthy program page for future interns, and a bright, friendly site for parents and children.",
-    cover: '/images/project-web.webp',
-    gallery: ['/images/projects/cover-web.webp', '/images/projects/web-1.webp', '/images/projects/web-2.webp', '/images/projects/web-3.webp', '/images/projects/web-4.webp', '/images/projects/web-5.webp'],
+    cover: '/images/projects/cover-web.webp',
+    gallery: ['/images/projects/web-1.webp', '/images/projects/web-2.webp', '/images/projects/web-3.webp', '/images/projects/web-4.webp', '/images/projects/web-5.webp'],
     meta: { Year: '2025', Industry: 'Business', Client: 'Coding First & Bears Cinta Kamu', Duration: '1 month' },
     stack: ['WordPress', 'Elementor', 'HTML & CSS', 'SEO'],
     sections: [
@@ -345,6 +345,7 @@ export const projects = [
     summary: 'Business solutions in Python that automate workflows and integrate AI APIs.',
     description:
       'As a software developer intern at OpsGuide.ai, I engineered business solutions in Python focused on workflow automation and AI API integration, and proactively found where AI could be applied to real business case studies.',
+    cover: '/images/project-web.webp',
     meta: { Year: '2025', Type: 'Internship', Role: 'Software Developer' },
     stack: ['Python', 'AI APIs', 'Automation'],
   },
